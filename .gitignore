@@ -1,0 +1,14 @@
+.DS_Store
+
+# Xcode
+ipad-app/build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Python
+__pycache__/
+*.pyc
+
+# Local Mac settings (person, album)
+mac-sync/config.sh
