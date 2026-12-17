@@ -1,0 +1,596 @@
+{
+  "sourceLanguage": "fr",
+  "version": "1.0",
+  "strings": {
+    "1 minute": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 minute"
+          }
+        }
+      }
+    },
+    "10 secondes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10 seconds"
+          }
+        }
+      }
+    },
+    "2 minutes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2 minutes"
+          }
+        }
+      }
+    },
+    "20 secondes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "20 seconds"
+          }
+        }
+      }
+    },
+    "30 secondes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 seconds"
+          }
+        }
+      }
+    },
+    "5 minutes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 minutes"
+          }
+        }
+      }
+    },
+    "Affichage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Display"
+          }
+        }
+      }
+    },
+    "Afficher la date": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Date"
+          }
+        }
+      }
+    },
+    "Afficher le lieu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Place"
+          }
+        }
+      }
+    },
+    "Astuce : pour un cadre dédié, activez l'Accès guidé (Réglages › Accessibilité) et laissez l'iPad branché.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tip: for a dedicated frame, turn on Guided Access (Settings › Accessibility) and keep the iPad plugged in."
+          }
+        }
+      }
+    },
+    "Aucun": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        }
+      }
+    },
+    "Aucune photo dans ce dossier pour l'instant. Ajoutez-y des photos (JPEG, HEIC ou PNG), ou choisissez-en un autre dans les réglages.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No photos in this folder yet. Add some (JPEG, HEIC or PNG), or choose another folder in the settings."
+          }
+        }
+      }
+    },
+    "Automatique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic"
+          }
+        }
+      }
+    },
+    "Automatique : la photo remplit l'écran quand elle s'y prête, cadrée sur les visages. Deux photos en hauteur s'affichent côte à côte.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic: a photo fills the screen when it suits it, framed on the faces. Two portrait photos are shown side by side."
+          }
+        }
+      }
+    },
+    "Cadrage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Framing"
+          }
+        }
+      }
+    },
+    "Choisir le dossier…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose Folder…"
+          }
+        }
+      }
+    },
+    "Choisissez un dossier de photos pour commencer.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a folder of photos to get started."
+          }
+        }
+      }
+    },
+    "Choisissez un dossier de photos, dans iCloud Drive ou sur l'iPad. Chaque jour, l'app en tire 50 au hasard, les garde sur l'iPad et les affiche sans réseau. S'il contient des lots préparés par un Mac, c'est le plus récent qui s'affiche.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a folder of photos, in iCloud Drive or on the iPad. Every day, the app picks 50 at random, keeps them on the iPad and shows them offline. If the folder holds sets prepared by a Mac, the latest one is shown."
+          }
+        }
+      }
+    },
+    "De": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From"
+          }
+        }
+      }
+    },
+    "Dernière vérification": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last Check"
+          }
+        }
+      }
+    },
+    "Dossier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folder"
+          }
+        }
+      }
+    },
+    "Durée par photo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Time per Photo"
+          }
+        }
+      }
+    },
+    "En veille jusqu'à %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sleeping until %@"
+          }
+        }
+      }
+    },
+    "Espace utilisé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Storage Used"
+          }
+        }
+      }
+    },
+    "Fondu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fade"
+          }
+        }
+      }
+    },
+    "Fondu zoomé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zooming Fade"
+          }
+        }
+      }
+    },
+    "Glissement": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slide"
+          }
+        }
+      }
+    },
+    "Impossible d'ouvrir le dossier iCloud Drive. Choisissez-le à nouveau dans les réglages.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The folder can't be opened. Choose it again in the settings."
+          }
+        }
+      }
+    },
+    "Impossible de garder l'accès à ce dossier : %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Access to this folder can't be kept: %@"
+          }
+        }
+      }
+    },
+    "Le dernier lot n'est pas encore lisible (%@). Nouvel essai dans 15 minutes.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The latest photos can't be read yet (%@). Trying again in 15 minutes."
+          }
+        }
+      }
+    },
+    "Lot du": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set From"
+          }
+        }
+      }
+    },
+    "Lot incomplet (%lld photos) : la suite au prochain essai.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incomplete set (%lld photos): the rest comes on the next try."
+          }
+        }
+      }
+    },
+    "manifest invalide": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "invalid manifest"
+          }
+        }
+      }
+    },
+    "Nuit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Pendant la veille": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "While Asleep"
+          }
+        }
+      }
+    },
+    "Photo %lld sur %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photo %lld of %lld"
+          }
+        }
+      }
+    },
+    "Photo entière": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whole Photo"
+          }
+        }
+      }
+    },
+    "Photo précédente": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Previous Photo"
+          }
+        }
+      }
+    },
+    "Photo suivante": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next Photo"
+          }
+        }
+      }
+    },
+    "Photos du jour": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's Photos"
+          }
+        }
+      }
+    },
+    "Photos en cache": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos Stored"
+          }
+        }
+      }
+    },
+    "photos pas encore téléchargées": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "photos not downloaded yet"
+          }
+        }
+      }
+    },
+    "Plein écran": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fill Screen"
+          }
+        }
+      }
+    },
+    "Récupération": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloading"
+          }
+        }
+      }
+    },
+    "Récupération des photos… %lld/%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Getting the photos… %lld/%lld"
+          }
+        }
+      }
+    },
+    "Réessayer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "Réglages": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "Source des photos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photo Source"
+          }
+        }
+      }
+    },
+    "Touchez l'écran pour voir les photos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap the screen to see the photos"
+          }
+        }
+      }
+    },
+    "Transition": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transition"
+          }
+        }
+      }
+    },
+    "Veille la nuit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sleep at Night"
+          }
+        }
+      }
+    },
+    "Verrouiller : l'iPad se verrouille selon son réglage Verrouillage automatique (Réglages › Luminosité et affichage, pas sur « Jamais »), ce qui laisse iOS faire sa maintenance et ses sauvegardes. Le matin, il faut le réveiller à la main : une app ne peut pas rallumer l'écran.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lock: the iPad locks according to its Auto-Lock setting (Settings › Display & Brightness, not set to “Never”), which lets iOS run its maintenance and backups. In the morning someone has to wake it: an app can't turn the screen back on."
+          }
+        }
+      }
+    },
+    "Verrouiller l'iPad": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lock the iPad"
+          }
+        }
+      }
+    },
+    "Vérifier maintenant": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check Now"
+          }
+        }
+      }
+    },
+    "Zoom lent": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slow Zoom"
+          }
+        }
+      }
+    },
+    "À": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To"
+          }
+        }
+      }
+    },
+    "Écran noir": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black Screen"
+          }
+        }
+      }
+    },
+    "Écran noir : luminosité au minimum, les photos reviennent toutes seules le matin. Touchez l'écran pour les voir pendant la nuit.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black screen: brightness at its minimum, and the photos come back by themselves in the morning. Tap the screen to see them during the night."
+          }
+        }
+      }
+    }
+  }
+}

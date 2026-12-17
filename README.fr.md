@@ -16,6 +16,7 @@ Il a été fait pour un vieil iPad de 64 Go qui ne peut pas accueillir une photo
 - **Transitions** : fondu, fondu zoomé ou glissement, et zoom lent en option.
 - **Mode nuit** : écran noir entre deux heures, les photos reviennent seules le matin ; ou bien l'iPad se verrouille pour la nuit.
 - **Aucun compte, aucune publicité, aucune donnée collectée.**
+- **En français et en anglais**, selon la langue de l'iPad.
 
 ## Deux façons de l'alimenter
 

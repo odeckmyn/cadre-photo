@@ -8,15 +8,16 @@ struct SettingsView: View {
     @State private var folderError: String?
 
     private let intervals: [(String, Double)] = [
-        ("10 secondes", 10), ("20 secondes", 20), ("30 secondes", 30),
-        ("1 minute", 60), ("2 minutes", 120), ("5 minutes", 300),
+        (String(localized: "10 secondes"), 10), (String(localized: "20 secondes"), 20),
+        (String(localized: "30 secondes"), 30), (String(localized: "1 minute"), 60),
+        (String(localized: "2 minutes"), 120), (String(localized: "5 minutes"), 300),
     ]
 
     var body: some View {
         NavigationStack {
             Form {
                 Section {
-                    LabeledContent("Dossier", value: settings.folderBookmark == nil ? "Aucun" : settings.folderName)
+                    LabeledContent("Dossier", value: settings.folderBookmark == nil ? String(localized: "Aucun") : settings.folderName)
                     Button("Choisir le dossier…") { pickingFolder = true }
                     if let folderError {
                         Text(folderError).foregroundStyle(.orange)
@@ -102,7 +103,7 @@ struct SettingsView: View {
                         settings.folderBookmark = try SharedFolder.bookmark(for: url)
                         folderError = nil
                     } catch {
-                        folderError = "Impossible de garder l'accès à ce dossier : \(error.localizedDescription)"
+                        folderError = String(localized: "Impossible de garder l'accès à ce dossier : \(error.localizedDescription)")
                     }
                 case .failure(let error):
                     folderError = error.localizedDescription
@@ -114,9 +115,9 @@ struct SettingsView: View {
     private var nightFooter: String {
         switch settings.nightMode {
         case .dim:
-            "Écran noir : luminosité au minimum, les photos reviennent toutes seules le matin. Touchez l'écran pour les voir pendant la nuit."
+            String(localized: "Écran noir : luminosité au minimum, les photos reviennent toutes seules le matin. Touchez l'écran pour les voir pendant la nuit.")
         case .lock:
-            "Verrouiller : l'iPad se verrouille selon son réglage Verrouillage automatique (Réglages › Luminosité et affichage, pas sur « Jamais »), ce qui laisse iOS faire sa maintenance et ses sauvegardes. Le matin, il faut le réveiller à la main : une app ne peut pas rallumer l'écran."
+            String(localized: "Verrouiller : l'iPad se verrouille selon son réglage Verrouillage automatique (Réglages › Luminosité et affichage, pas sur « Jamais »), ce qui laisse iOS faire sa maintenance et ses sauvegardes. Le matin, il faut le réveiller à la main : une app ne peut pas rallumer l'écran.")
         }
     }
 

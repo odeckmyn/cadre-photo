@@ -103,7 +103,7 @@ final class DailyCache: ObservableObject {
             if let installed {
                 apply(installed.manifest, folder: installed.folder)
                 if !installed.manifest.complete {
-                    lastError = "Lot incomplet (\(installed.manifest.photos.count) photos) : la suite au prochain essai."
+                    lastError = String(localized: "Lot incomplet (\(installed.manifest.photos.count) photos) : la suite au prochain essai.")
                 }
             }
         case .failure(let error):
@@ -173,7 +173,7 @@ final class DailyCache: ObservableObject {
         }
         guard !copied.isEmpty else {
             try? fm.removeItem(at: partial)
-            throw FolderError.unreadable("photos pas encore téléchargées")
+            throw FolderError.unreadable(String(localized: "photos pas encore téléchargées"))
         }
 
         let manifest = LocalManifest(id: id, photos: copied, complete: copied.count == wanted)

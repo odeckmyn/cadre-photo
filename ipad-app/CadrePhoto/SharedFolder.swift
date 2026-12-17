@@ -24,11 +24,11 @@ enum FolderError: LocalizedError {
     var errorDescription: String? {
         switch self {
         case .noAccess:
-            "Impossible d'ouvrir le dossier iCloud Drive. Choisissez-le à nouveau dans les réglages."
+            String(localized: "Impossible d'ouvrir le dossier iCloud Drive. Choisissez-le à nouveau dans les réglages.")
         case .noSet:
-            "Aucune photo dans ce dossier pour l'instant. Ajoutez-y des photos (JPEG, HEIC ou PNG), ou choisissez-en un autre dans les réglages."
+            String(localized: "Aucune photo dans ce dossier pour l'instant. Ajoutez-y des photos (JPEG, HEIC ou PNG), ou choisissez-en un autre dans les réglages.")
         case .unreadable(let detail):
-            "Le dernier lot n'est pas encore lisible (\(detail)). Nouvel essai dans 15 minutes."
+            String(localized: "Le dernier lot n'est pas encore lisible (\(detail)). Nouvel essai dans 15 minutes.")
         }
     }
 }
@@ -84,7 +84,7 @@ enum SharedFolder {
         do {
             return try decoder.decode(RemoteManifest.self, from: data)
         } catch {
-            throw FolderError.unreadable("manifest invalide")
+            throw FolderError.unreadable(String(localized: "manifest invalide"))
         }
     }
 

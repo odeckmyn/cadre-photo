@@ -396,6 +396,7 @@ private struct ControlsOverlay: View {
                         .padding(14)
                         .background(.ultraThinMaterial, in: Circle())
                 }
+                .accessibilityLabel("Réglages")
             }
             Spacer()
             HStack(spacing: 40) {
@@ -403,10 +404,12 @@ private struct ControlsOverlay: View {
                     Image(systemName: "chevron.left").font(.title).padding(18)
                         .background(.ultraThinMaterial, in: Circle())
                 }
+                .accessibilityLabel("Photo précédente")
                 Button(action: next) {
                     Image(systemName: "chevron.right").font(.title).padding(18)
                         .background(.ultraThinMaterial, in: Circle())
                 }
+                .accessibilityLabel("Photo suivante")
             }
         }
         .foregroundStyle(.white)

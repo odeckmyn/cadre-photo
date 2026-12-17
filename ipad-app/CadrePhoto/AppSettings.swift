@@ -13,9 +13,9 @@ enum Framing: String, CaseIterable, Identifiable {
     var id: String { rawValue }
     var label: String {
         switch self {
-        case .auto: "Automatique"
-        case .fit: "Photo entière"
-        case .fill: "Plein écran"
+        case .auto: String(localized: "Automatique")
+        case .fit: String(localized: "Photo entière")
+        case .fill: String(localized: "Plein écran")
         }
     }
 }
@@ -26,9 +26,9 @@ enum TransitionStyle: String, CaseIterable, Identifiable {
     var id: String { rawValue }
     var label: String {
         switch self {
-        case .fade: "Fondu"
-        case .zoom: "Fondu zoomé"
-        case .slide: "Glissement"
+        case .fade: String(localized: "Fondu")
+        case .zoom: String(localized: "Fondu zoomé")
+        case .slide: String(localized: "Glissement")
         }
     }
 }
@@ -44,8 +44,8 @@ enum NightMode: String, CaseIterable, Identifiable {
     var id: String { rawValue }
     var label: String {
         switch self {
-        case .dim: "Écran noir"
-        case .lock: "Verrouiller l'iPad"
+        case .dim: String(localized: "Écran noir")
+        case .lock: String(localized: "Verrouiller l'iPad")
         }
     }
 }

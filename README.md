@@ -18,6 +18,7 @@ It was made for an old 64 GB iPad that cannot hold a 100,000-photo iCloud librar
 - **Transitions**: fade, zooming fade or slide, plus an optional slow zoom.
 - **Night mode**: a black screen between two times, with the photos back by themselves in the morning; or the iPad is allowed to lock for the night.
 - **No account, no ads, no data collected.**
+- **English and French**, following the iPad's language.
 
 ## Two ways to feed it
 

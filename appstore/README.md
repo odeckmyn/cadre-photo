@@ -2,7 +2,7 @@
 
 Une app installée depuis l'App Store n'expire jamais, contrairement à une installation par Xcode (un an). Cadre Photo est publiée en public et gratuitement.
 
-Ce dossier contient la fiche à remplir (en français et en anglais) et `screenshots/` : 5 captures iPad 13 pouces (2752 × 2064 et 2064 × 2752), prêtes à déposer. L'icône est dans l'app (`ipad-app/CadrePhoto/Assets.xcassets`).
+Ce dossier contient la fiche à remplir (en français et en anglais) et `screenshots/` : 5 captures iPad 13 pouces (2752 × 2064 et 2064 × 2752) par langue, dans `fr/` et `en/`, prêtes à déposer. L'app elle-même est en français et en anglais, selon la langue de l'iPad. L'icône est dans l'app (`ipad-app/CadrePhoto/Assets.xcassets`).
 
 Le site, dans `docs/` et servi par GitHub Pages, fournit les trois adresses demandées par Apple :
 
@@ -35,7 +35,7 @@ Le site, dans `docs/` et servi par GitHub Pages, fournit les trois adresses dema
 Pour chaque nouvel envoi, il faudra augmenter le numéro de build (`CURRENT_PROJECT_VERSION` dans `ipad-app/project.yml`).
 
 ### 3. Remplir la page de la version 1.0, en français
-- **Captures iPad 13 pouces** : les 5 fichiers de `screenshots/`, dans l'ordre. Les captures iPhone ne sont pas demandées : l'app est réservée à l'iPad.
+- **Captures iPad 13 pouces** : les 5 fichiers de `screenshots/fr/`, dans l'ordre. Les captures iPhone ne sont pas demandées : l'app est réservée à l'iPad.
 - **Sous-titre** : `Vos photos en diaporama`
 - **Description** et **mots-clés** : voir « Français » plus bas.
 - **URL d'assistance**, **URL marketing** : voir le tableau plus haut.
@@ -46,7 +46,7 @@ Pour chaque nouvel envoi, il faudra augmenter le numéro de build (`CURRENT_PROJ
 - **Publication de la version** : automatique, ou manuelle si tu veux choisir le jour.
 
 ### 4. Ajouter l'anglais
-En haut à droite de la page de la version, menu des langues › **Anglais (États-Unis)**. Remplis-le avec la partie « English » plus bas. Les captures sont les mêmes.
+En haut à droite de la page de la version, menu des langues › **Anglais (États-Unis)**. Remplis-le avec la partie « English » plus bas, et dépose les captures de `screenshots/en/`.
 
 ### 5. Le reste d'App Store Connect
 - **Informations sur l'app** :
@@ -110,7 +110,7 @@ Pick a folder of photos, in iCloud Drive or on the iPad. Every day, Cadre Photo 
 
 Going further: a free Mac script prepares a set of photos of one person from your Photos library every night, with the place and the faces' position. See the website.
 
-The app's interface is in French for now. Cadre Photo is open source: its code is on GitHub.
+Available in English and French. Cadre Photo is open source: its code is on GitHub.
 
 ## Notes pour la revue (anglais)
 
@@ -118,9 +118,9 @@ The app's interface is in French for now. Cadre Photo is open source: its code i
 >
 > To test it:
 > 1. Put a few photos (JPEG, HEIC or PNG) in any folder in the Files app, on the iPad or in iCloud Drive.
-> 2. Launch the app. The settings sheet opens: tap "Choisir le dossier…" ("Choose folder…") and pick that folder.
+> 2. Launch the app. The settings sheet opens: tap "Choose Folder…" and pick that folder.
 > 3. Tap "OK". The app copies up to 50 photos and starts the slideshow.
 >
-> Tap the screen to show the controls (previous, next, settings). Swipe to change photos. The app's interface is in French.
+> Tap the screen to show the controls (previous, next, settings). Swipe to change photos. The app is in English and French, following the device language.
 >
-> Night mode ("Nuit" in the settings) blacks out the screen between two times, 23:00 and 07:00 by default.
+> Night mode ("Night" in the settings) blacks out the screen between two times, 23:00 and 07:00 by default.

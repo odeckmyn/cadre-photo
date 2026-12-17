@@ -12,6 +12,7 @@
 		B13E8762654313FF9F3A514F /* PlainFolder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22EB2144B0EB90229C2BF77D /* PlainFolder.swift */; };
 		BC9CD9E1F75FA53DFCA2A028 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7AC2E30F8AD7F740B1222B8F /* Assets.xcassets */; };
 		C11EBBCEE1D864A1F6DE1234 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95DE847F31486B38E993C2EB /* AppSettings.swift */; };
+		C17C52BE18789ED60D5EAF11 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 64288106A9C1BD94AD500DD9 /* Localizable.xcstrings */; };
 		CD2A89B285C311998422EF3A /* DailyCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B53C3F7BEEDBEB9E30EA59F /* DailyCache.swift */; };
 		DA5192F4AC1B38773D6BE625 /* SharedFolder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E82D027521FF810DAE93076 /* SharedFolder.swift */; };
 		EAEAE706011D20E500B65B87 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A72D416449A5F968D5441F6F /* ContentView.swift */; };
@@ -23,6 +24,7 @@
 		0532D7AF03A9DB1C9AA8EB63 /* SlideshowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlideshowView.swift; sourceTree = "<group>"; };
 		22EB2144B0EB90229C2BF77D /* PlainFolder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlainFolder.swift; sourceTree = "<group>"; };
 		30744883C2433707776FC40E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		64288106A9C1BD94AD500DD9 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		7AC2E30F8AD7F740B1222B8F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		7B53C3F7BEEDBEB9E30EA59F /* DailyCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyCache.swift; sourceTree = "<group>"; };
 		81C24B5ACEC5A6BB102434B0 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
@@ -44,6 +46,7 @@
 				A72D416449A5F968D5441F6F /* ContentView.swift */,
 				7B53C3F7BEEDBEB9E30EA59F /* DailyCache.swift */,
 				30744883C2433707776FC40E /* Info.plist */,
+				64288106A9C1BD94AD500DD9 /* Localizable.xcstrings */,
 				22EB2144B0EB90229C2BF77D /* PlainFolder.swift */,
 				F6E859732080E871559AC53B /* PrivacyInfo.xcprivacy */,
 				81C24B5ACEC5A6BB102434B0 /* SettingsView.swift */,
@@ -106,11 +109,12 @@
 				};
 			};
 			buildConfigurationList = 98135CB9E80CDEDDAF4C737A /* Build configuration list for PBXProject "CadrePhoto" */;
-			developmentRegion = en;
+			developmentRegion = fr;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				Base,
 				en,
+				fr,
 			);
 			mainGroup = 6469C6E8E618ECEBD96242B0;
 			minimizedProjectReferenceProxies = 1;
@@ -130,6 +134,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				BC9CD9E1F75FA53DFCA2A028 /* Assets.xcassets in Resources */,
+				C17C52BE18789ED60D5EAF11 /* Localizable.xcstrings in Resources */,
 				FA5C70ED8C0146361678A597 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -204,12 +209,14 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 2;
@@ -271,6 +278,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -278,6 +286,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 2;
